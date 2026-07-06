@@ -4,9 +4,9 @@ werkzeug>=3.0.0
 
 # ── AI / Computer Vision ─────────────────────────────────────────────────────
 ultralytics>=8.3.0          # YOLO11 training + inference (8.3.0+ required for YOLO11)
-torch>=2.2.0
-torchvision>=0.17.0
-opencv-python-headless>=4.9.0
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.2.0+cpu
+torchvision==0.17.0+cpuopencv-python-headless>=4.9.0
 numpy>=1.26.0
 Pillow>=10.2.0
 
