@@ -1,0 +1,36 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Lumpy Skin Disease (LSD) Detection — YOLO11m Dataset Configuration
+#  PengwinTech Solutions | Academic Project 2026
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Absolute path to the dataset root directory
+# NOTE: Using absolute path avoids the double-directory resolution bug
+# where path: ./dataset inside dataset/data.yaml resolves to dataset/dataset/
+path: C:/Users/saraf/Downloads/lsd_project_DEFINITIVE/lsd_project/dataset
+
+train: images/train
+val:   images/val
+test:  images/test
+
+# Number of classes
+nc: 2
+
+# Class names — MUST match model.py class IDs exactly
+names:
+  0: Healthy
+  1: LumpySkinDisease
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  Dataset Summary
+#    Sources  : Roboflow Universe, Kaggle, public veterinary datasets
+#    Total    : ~2,345 images (cattle only — no dogs, cats, humans, etc.)
+#    Train    :  1,747 images (903 Healthy + 844 LSD)  — 74.5%
+#    Val      :    499 images (258 Healthy + 241 LSD)  — 21.3%
+#    Test     :     99 images (subset balanced)        —  4.2%
+#    Split    : ~70% / 20% / 10%
+#
+#  For Google Colab training (1,000-image subset):
+#    Train    :  700 images (350 Healthy + 350 LSD)
+#    Val      :  200 images (100 Healthy + 100 LSD)
+#    Test     :  100 images  (50 Healthy +  50 LSD)
+# ─────────────────────────────────────────────────────────────────────────────

@@ -1,0 +1,23 @@
+# ── Core Flask stack ────────────────────────────────────────────────────────
+flask>=3.0.0
+werkzeug>=3.0.0
+
+# ── AI / Computer Vision ─────────────────────────────────────────────────────
+ultralytics>=8.3.0          # YOLO11 training + inference (8.3.0+ required for YOLO11)
+torch>=2.2.0
+torchvision>=0.17.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+
+# ── Data handling ─────────────────────────────────────────────────────────────
+pandas>=2.2.0
+PyYAML>=6.0.1               # data.yaml parsing
+
+# ── Dataset collection (optional — needed only for 00_download_dataset.py) ───
+requests>=2.31.0            # HTTP downloads
+roboflow>=1.1.0             # Roboflow Universe API (set ROBOFLOW_API_KEY env var)
+# fiftyone>=0.23.0          # Open Images v7 (uncomment if using Open Images)
+
+# ── Deployment ────────────────────────────────────────────────────────────────
+gunicorn>=21.2.0
